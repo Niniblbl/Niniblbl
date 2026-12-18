@@ -30,10 +30,10 @@ bots ──► SSH honeypot ──► auth.log ──► Log Attack Detector ─
 
 #### Skills
 
-**Languages:** Python · C · C++ · JavaScript · PHP · SQL · Java
-**Security:** log analysis · MITRE ATT&CK · web vulnerabilities (SQLi, XSS) · honeypots · applied cryptography
-**Networks & systems:** TCP/IP · DNS · DHCP · routing & switching · Linux · Apache / Nginx · Docker · VMware
-**Certifications:** Cisco Ethical Hacker · Cisco Introduction to Modern AI · vendor certifications in telephony & collaboration (ACFE / ACSE)
+- **Languages:** Python · C · C++ · JavaScript · PHP · SQL · Java
+- **Security:** log analysis · MITRE ATT&CK · web vulnerabilities (SQLi, XSS) · honeypots · applied cryptography
+- **Networks & systems:** TCP/IP · DNS · DHCP · routing & switching · Linux · Apache / Nginx · Docker · VMware
+- **Certifications:** Cisco Ethical Hacker · Cisco Introduction to Modern AI · vendor certifications in telephony & collaboration (ACFE / ACSE)
 
 #### Contact
 
