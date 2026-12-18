@@ -1,12 +1,12 @@
-### Hi, I'm Anita 👋
+### Hi, I'm Anita :)
 
 Computer Science & Networks engineering student at **ISEN Brest**, currently an apprentice in technical support at a telecom & networking company. I'm heading towards **cybersecurity**: detection, log analysis, and building tools that are secure by design.
 
-🔎 Looking for a **3-month internship (July – September 2027)** in cybersecurity, networking or software development.
+Looking for a **3-month internship (July – September 2027)** in cybersecurity, networking or software development.
 
 ---
 
-#### 🛡️ Security projects
+#### Security projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -21,21 +21,21 @@ The honeypot and the detector work together: the honeypot attracts attacks, and 
 bots ──► SSH honeypot ──► auth.log ──► Log Attack Detector ──► alerts
 ```
 
-#### 🌐 Other projects
+#### Other projects
 
 - [**Interactive 3D résumé**](https://niniblbl.github.io/interractive_cv/): my résumé as a cosy 3D desk you can click around (Three.js)
 - [**Solar Installations Map of France**](https://github.com/Niniblbl/carte-panneaux-solaires): PHP / MySQL web app built at ISEN, security-hardened in 2026
 
 ---
 
-#### 🧰 Skills
+#### Skills
 
 **Languages:** Python · C · C++ · JavaScript · PHP · SQL · Java
 **Security:** log analysis · MITRE ATT&CK · web vulnerabilities (SQLi, XSS) · honeypots · applied cryptography
 **Networks & systems:** TCP/IP · DNS · DHCP · routing & switching · Linux · Apache / Nginx · Docker · VMware
 **Certifications:** Cisco Ethical Hacker · Cisco Introduction to Modern AI · vendor certifications in telephony & collaboration (ACFE / ACSE)
 
-#### 📫 Contact
+#### Contact
 
 [LinkedIn](https://www.linkedin.com/in/anita-pessel) · [Interactive résumé](https://niniblbl.github.io/interractive_cv/)
 
