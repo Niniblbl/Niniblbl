@@ -1,6 +1,6 @@
 ### Hi, I'm Anita 👋
 
-Computer Science & Networks engineering student at **ISEN Brest**, currently an apprentice in technical product support at **Alcatel-Lucent Enterprise**. I'm heading towards **cybersecurity**: detection, log analysis, and building tools that are secure by design.
+Computer Science & Networks engineering student at **ISEN Brest**, currently an apprentice in technical support at a telecom & networking company. I'm heading towards **cybersecurity**: detection, log analysis, and building tools that are secure by design.
 
 🔎 Looking for a **3-month internship (July – September 2027)** in cybersecurity, networking or software development.
 
@@ -33,7 +33,7 @@ bots ──► SSH honeypot ──► auth.log ──► Log Attack Detector ─
 **Languages:** Python · C · C++ · JavaScript · PHP · SQL · Java
 **Security:** log analysis · MITRE ATT&CK · web vulnerabilities (SQLi, XSS) · honeypots · applied cryptography
 **Networks & systems:** TCP/IP · DNS · DHCP · routing & switching · Linux · Apache / Nginx · Docker · VMware
-**Certifications:** Cisco Ethical Hacker · Cisco Introduction to Modern AI · Alcatel-Lucent ACFE / ACSE
+**Certifications:** Cisco Ethical Hacker · Cisco Introduction to Modern AI · vendor certifications in telephony & collaboration (ACFE / ACSE)
 
 #### 📫 Contact
 
